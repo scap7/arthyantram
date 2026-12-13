@@ -1,6 +1,6 @@
 # ArthYantram
 
-**ArthYantram** is a modular monolith payment orchestration, connected banking, and settlement reconciliation engine built with **Java 21**, **Spring Boot**, and **Spring Modulith**.
+**ArthYantram** is a modular monolith payment orchestration, connected banking, and settlement reconciliation engine built with **Java 17**, **Spring Boot**, and **Spring Modulith**.
 
 It models the full lifecycle of a real-world payout system—from atomic double-entry ledger transfers and encrypted bank disbursements to concurrent webhook deduplication, Kafka-backed notifications, and T+2 Slowly Changing Dimension (SCD Type 2) reconciliation.
 
@@ -46,7 +46,7 @@ src/main/java/com/arthyantram/
 
 | Layer | Technology |
 | :--- | :--- |
-| **Language & Framework** | Java 21, Spring Boot 4.x, Spring Modulith, Spring Security, Spring Data JPA |
+| **Language & Framework** | Java 17, Spring Boot 4.x, Spring Modulith, Spring Security, Spring Data JPA |
 | **Database & Migrations** | PostgreSQL 16, Liquibase |
 | **Messaging & Concurrency** | Apache Kafka, Redis |
 | **Resilience** | Resilience4j (RateLimiter, CircuitBreaker) |
@@ -59,7 +59,7 @@ src/main/java/com/arthyantram/
 Infrastructure (PostgreSQL, and later Redis & Kafka) runs inside Docker Compose while the Spring Boot application runs natively for fast iteration and IDE debugging.
 
 ### Prerequisites
-* **Java 21** (JDK)
+* **Java 17** (JDK)
 * **Docker** & **Docker Compose**
 
 ### Run Locally
